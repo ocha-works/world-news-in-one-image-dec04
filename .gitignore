@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+out/
+test_font.png
+crop_top.png
+crop_bottom.png
